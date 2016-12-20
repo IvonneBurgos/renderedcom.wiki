@@ -14,3 +14,8 @@ Se probó de manera local con
 La aplicación está desarrollada con:
 * PHP 5.5.9
 * Javascript
+
+Requerimientos
+* [Instalar Owncloud 9.0.4 en Ubuntu 14.04](https://doc.owncloud.org/server/9.0/admin_manual/installation/source_installation.html#ubuntu-installation-label)
+* Instalar y configurar Afanasy 2.1.0
+
