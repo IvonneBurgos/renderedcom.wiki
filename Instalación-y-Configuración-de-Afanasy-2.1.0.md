@@ -1,0 +1,21 @@
+# Instalación
+
+## Server
+
+1. Descargar y desempaquetar el paquete de [instalación](http://cgru.info/downloads) para Ubuntu 14.04 LTS.
+1. Abrir la consola de Linux e ingresar a la carpeta.
+1. Escribir `sudo ./install_afserver.sh`
+1. Luego `sudo ./install_cgru.sh`
+
+## Render
+
+Para las máquinas que van a funcionar como esclavos de renderización. Deben tener instalado Blender previamente
+
+### Ubuntu
+1. Descargar y desempaquetar el paquete de [instalación](http://cgru.info/downloads) para Ubuntu 14.04 LTS.
+1. Abrir la consola de Linux e ingresar a la carpeta.
+1. Escribir `sudo ./install_afrender.sh`
+1. Luego `sudo ./install_cgru.sh`
+
+### Windows
+
