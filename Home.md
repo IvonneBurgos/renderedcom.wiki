@@ -4,3 +4,13 @@ Render EDCOM, es una aplicación desarrollada para OwnCloud 9.0.4. Mediante esta
 
 Se probó de manera local con
 * Ubuntu 14.04
+
+## Características
+* Lista los archivos .blend que el usuario ha guardado en su repositorio.
+* Elección del rango de frames a renderizar de una archivo.
+* Nombre de escena con identificador único de fecha y hora.
+
+## Lenguajes de Desarollo
+La aplicación está desarrollada con:
+* PHP 5.5.9
+* Javascript
