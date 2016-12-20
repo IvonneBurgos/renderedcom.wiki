@@ -19,3 +19,12 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 
 ### Windows
 
+# Configuración
+## Server
+### Archivos de Configuración
+### Variables de Entorno
+
+## Render
+### Ubuntu
+### Windows
+
