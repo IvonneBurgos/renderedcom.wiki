@@ -22,7 +22,16 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 # Configuración
 ## Server
 ### Archivos de Configuración
+1. Crear un archivo `config.json` en `opt/cgru` con la siguiente información
+`{"cgru_config":{
+
+	"af_servername":"127.0.0.1" (su ip, en este caso es la loopback porque es una prueba local),
+	"":""
+}}`
 ### Variables de Entorno
+Hay algunas variables de entorno se establecieron en el servidor para hacer posible la comunicación entre la aplicación y Afanasy
+
+
 
 ## Render
 ### Ubuntu
