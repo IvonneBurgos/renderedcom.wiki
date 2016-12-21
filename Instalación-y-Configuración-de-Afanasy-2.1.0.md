@@ -2,7 +2,7 @@
 
 ## Server
 
-1. Descargar y desempaquetar el paquete de [instalación](http://cgru.info/downloads) para Ubuntu 14.04 LTS.
+1. Descargar y desempaquetar el paquete de [instalación](https://sourceforge.net/projects/cgru/files/2.1.0/) para Ubuntu 14.04 LTS.
 1. Abrir la consola de Linux e ingresar a la carpeta.
 1. Escribir `sudo ./install_afserver.sh`
 1. Luego `sudo ./install_cgru.sh`
