@@ -21,14 +21,15 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 
 # Configuración
 ## Server
-### Archivos de Configuración
-1. Crear un archivo `config.json` en `opt/cgru` con la siguiente información
-`{"cgru_config":{
-}}`
 ### Variables de Entorno
 Hay algunas variables de entorno se establecieron en el servidor para hacer posible la comunicación entre la aplicación y Afanasy
 
-
+### Archivos de Configuración
+1. Crear un archivo `config.json` en `opt/cgru` con la siguiente información
+`{"cgru_config":{
+  "af_servername:" "su ip",
+}}`
+1. Duplicar el archivo `setup.sh` , cambiar el nombre a `setup_render.sh` y editar la línea `export CGRU_LOCATION=$PWD` por `export CGRU_LOCATION ='/opt/cgru'`
 
 ## Render
 ### Ubuntu
