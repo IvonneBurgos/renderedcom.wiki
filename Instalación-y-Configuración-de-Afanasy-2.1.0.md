@@ -23,6 +23,10 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 ## Server
 ### Variables de Entorno
 Hay algunas variables de entorno se establecieron en el servidor para hacer posible la comunicación entre la aplicación y Afanasy
+1. Editar `sudo nano envvars` en `etc/apache2`. Al final del archivo agregar:
+* `export CGRU_LOCATION="/opt/cgru"`
+* `export CGRU_PYTHON="${CGRU_LOCATION}/lib/python"`
+* `export PYTHONPATH="${CGRU_PYTHON}"`
 
 ### Archivos de Configuración
 1. Crear un archivo `config.json` en `opt/cgru` con la siguiente información
@@ -31,7 +35,6 @@ Hay algunas variables de entorno se establecieron en el servidor para hacer posi
 }}`
 1. Duplicar el archivo `setup.sh` , cambiar el nombre a `setup_render.sh` y editar la línea `export CGRU_LOCATION=$PWD` por `export CGRU_LOCATION ='/opt/cgru'`
 1. Crear el archivo `blenderjob.py` en `opt/cgru/afanasy/python` 
-
 
 ## Render
 ### Ubuntu
