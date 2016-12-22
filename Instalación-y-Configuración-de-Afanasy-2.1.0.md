@@ -21,7 +21,8 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 ## Server
 ### Variables de Entorno
 Hay algunas variables de entorno se establecieron en el servidor para hacer posible la comunicación entre la aplicación y Afanasy
-1. Editar `sudo nano envvars` en `etc/apache2`. Al final del archivo agregar:
+
+Editar `sudo nano envvars` en `etc/apache2`. Al final del archivo agregar:
 * `export CGRU_LOCATION="/opt/cgru"`
 * `export CGRU_PYTHON="${CGRU_LOCATION}/lib/python"`
 * `export PYTHONPATH="${CGRU_PYTHON}"`
