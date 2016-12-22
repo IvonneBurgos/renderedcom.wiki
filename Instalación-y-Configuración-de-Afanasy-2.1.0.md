@@ -17,8 +17,6 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 1. Escribir `sudo ./install_afrender.sh`
 1. Luego `sudo ./install_cgru.sh`
 
-### Windows
-
 # Configuración
 ## Server
 ### Variables de Entorno
