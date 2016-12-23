@@ -16,7 +16,7 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 1. Abrir la consola de Linux e ingresar a la carpeta.
 1. Escribir `sudo ./install_afrender.sh`
 1. Luego `sudo ./install_cgru.sh`
-1. Iniciar CGRU - Afanasy desde las aplicaciones de Ubuntu.
+1. Iniciar CGRU - Afanasy (**Keeper**)desde las aplicaciones de Ubuntu.
 
 ### Windows 
 1. Descargar y desempaquetar el paquete de [instalación](https://sourceforge.net/projects/cgru/files/2.1.0/cgru.2.1.0.windows.zip/download) para Windows.
@@ -48,6 +48,3 @@ Editar `sudo nano envvars` en `etc/apache2`. Al final del archivo agregar:
 Una vez iniciado CGRU-Afanasy, se debe registrar la ip del servidor
 
 `CGRU -> AFANASY -> Set Server -> ip`
-
-### Windows
-
