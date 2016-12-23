@@ -17,6 +17,8 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 1. Escribir `sudo ./install_afrender.sh`
 1. Luego `sudo ./install_cgru.sh`
 1. Iniciar CGRU - Afanasy (**Keeper**)desde las aplicaciones de Ubuntu.
+1. Una vez iniciado CGRU-Afanasy, se debe registrar la ip del servidor
+`CGRU -> AFANASY -> Set Server -> indicar la IP del servidor`
 
 ### Windows 
 1. Descargar y desempaquetar el paquete de [instalación](https://sourceforge.net/projects/cgru/files/2.1.0/cgru.2.1.0.windows.zip/download) para Windows.
@@ -26,6 +28,7 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 1. Ejecutar **render.cmd** en el **Keeper** `Click derecho -> Afanasy -> Local Render`
  
 # Configuración
+Esta configuración es necesaria para el trabajo con Owncloud.
 ## Server
 ### Variables de Entorno
 Hay algunas variables de entorno se establecieron en el servidor para hacer posible la comunicación entre la aplicación y Afanasy.
@@ -42,9 +45,3 @@ Editar `sudo nano envvars` en `etc/apache2`. Al final del archivo agregar:
 }}`
 1. Duplicar el archivo `setup.sh` , cambiar el nombre a `setup_render.sh` y editar la línea `export CGRU_LOCATION=$PWD` por `export CGRU_LOCATION ='/opt/cgru'`
 1. Crear el archivo `blenderjob.py` en `opt/cgru/afanasy/python` 
-
-## Render
-### Ubuntu
-Una vez iniciado CGRU-Afanasy, se debe registrar la ip del servidor
-
-`CGRU -> AFANASY -> Set Server -> ip`
