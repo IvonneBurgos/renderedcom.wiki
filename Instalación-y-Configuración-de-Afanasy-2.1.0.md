@@ -18,6 +18,7 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 1. Luego `sudo ./install_cgru.sh`
 1. Iniciar CGRU - Afanasy (**Keeper**)desde las aplicaciones de Ubuntu.
 1. Una vez iniciado CGRU-Afanasy, se debe registrar la ip del servidor
+
 `CGRU -> AFANASY -> Set Server -> indicar la IP del servidor`
 
 ### Windows 
@@ -26,7 +27,14 @@ Para las máquinas que van a funcionar como esclavos de renderización. Deben te
 1. Ejecutar **start.cmd**. Aparecerá **Keeper** en la lista de iconos de notificaciones. Hacer click derecho para obtener las opciones de menú.
 1. `Click derecho -> Afanasy -> Set to Server -> indicar la IP del servidor`
 1. Ejecutar **render.cmd** en el **Keeper** `Click derecho -> Afanasy -> Local Render`
- 
+
+
+***
+
+_**Nota**_ 
+
+Para probar el funcionamiento independiente de AFANASY, seguir los pasos hasta aquí y crear una carpeta compartida entre el servidor y los esclavos de renderización para guardar las imágenes procesadas.
+
 # Configuración
 Esta configuración es necesaria para el trabajo con Owncloud.
 ## Server
