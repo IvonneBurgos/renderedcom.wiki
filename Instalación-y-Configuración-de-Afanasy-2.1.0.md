@@ -9,7 +9,7 @@
 
 ## Render Slave
 
-Requisitos:  Para las máquinas que van a funcionar como esclavos de renderización. Deben tener instalado Blender previamente. sudo apt-get install blender
+Requisitos:  Para las máquinas que van a funcionar como esclavos de renderización. Deben tener instalado Blender previamente. `sudo apt-get install blender`
 
 ### Ubuntu
 1. Descargar y desempaquetar el paquete de [instalación](http://cgru.info/downloads) para Ubuntu 14.04 LTS.
