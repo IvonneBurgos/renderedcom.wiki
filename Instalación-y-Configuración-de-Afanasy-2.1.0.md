@@ -35,7 +35,9 @@ Requisitos:  Para las máquinas que van a funcionar como esclavos de renderizaci
 # Configuración
 
 ## Afanasy Server
+
+
+
 ## Render Slave
 
-Github CGRU- Afanasy: 
-
+GitHub [CGRU - Afanasy](https://github.com/CGRU/cgru)
