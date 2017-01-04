@@ -36,7 +36,10 @@ Requisitos:  Para las máquinas que van a funcionar como esclavos de renderizaci
 
 ## Afanasy Server
 
-
+1. Crear un archivo `config.json` en `opt/cgru` con la siguiente información
+`{"cgru_config":{
+  "af_servername:" "su ip",
+}}`
 
 ## Render Slave
 
