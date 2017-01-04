@@ -52,5 +52,5 @@ Editar `sudo nano envvars` en `etc/apache2`. Al final del archivo agregar:
   "af_servername:" "su ip",
 }}`
 1. Duplicar el archivo `setup.sh` , cambiar el nombre a `setup_render.sh` y editar la línea `export CGRU_LOCATION=$PWD` por `export CGRU_LOCATION ='/opt/cgru'`
-1. Crear el archivo `blenderjob.py` en `opt/cgru/afanasy/python` 
+1. Crear el archivo `blenderjob.py` en `opt/cgru/afanasy/python` . Descargar [aquí](https://drive.google.com/open?id=0B-vSHA5joYhdQjN6NFBuaEJ1Wnc)
 
