@@ -1,3 +1,24 @@
+
+# Configuración
+Esta configuración es necesaria para el trabajo con Owncloud.
+## Server
+### Variables de Entorno
+Hay algunas variables de entorno se establecieron en el servidor para hacer posible la comunicación entre la aplicación y Afanasy.
+
+Editar `sudo nano envvars` en `etc/apache2`. Al final del archivo agregar:
+* `export CGRU_LOCATION="/opt/cgru"`
+* `export CGRU_PYTHON="${CGRU_LOCATION}/lib/python"`
+* `export PYTHONPATH="${CGRU_PYTHON}"`
+
+### Archivos de Configuración
+1. Crear un archivo `config.json` en `opt/cgru` con la siguiente información
+`{"cgru_config":{
+  "af_servername:" "su ip",
+}}`
+1. Duplicar el archivo `setup.sh` , cambiar el nombre a `setup_render.sh` y editar la línea `export CGRU_LOCATION=$PWD` por `export CGRU_LOCATION ='/opt/cgru'`
+1. Crear el archivo `blenderjob.py` en `opt/cgru/afanasy/python` . Descargar [aquí](https://drive.google.com/open?id=0B-vSHA5joYhdQjN6NFBuaEJ1Wnc)
+
+
 # Requisitos
 
 **1.** Agregar al usuario del server de Afanasy al grupo www-data.
