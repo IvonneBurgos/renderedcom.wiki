@@ -1,19 +1,22 @@
 # Requisitos
 
-1. Agregar al usuario del server de Afanasy al grupo www-data.
+**1.** Agregar al usuario del server de Afanasy al grupo www-data.
 
-1. Crear una carpeta dentro de Owncloud con el nombre de **Nube_Multimedia**
+**1.** Crear una carpeta dentro de Owncloud con el nombre de **Nube_Multimedia**
+
+**1.** Establecer los siguientes permisos:
  ```
 sudo -u www-data chown -R www-data:www-data /Nube_Multimedia
 sudo -u www-data chmod -R 0750 /Nube_Multimedia
 ```
-1. Habilitar la aplicaci처n **External storage support** 
-1. Ir a administraci처n y establecer la carpeta **Nube_Multimedia** como **Repositorio Local**.
+**1.** Habilitar la aplicaci처n **External storage support** 
+**1.** Ir a administraci처n y establecer la carpeta **Nube_Multimedia** como **Repositorio Local**.
  
 
 # Instalaci처n
-1. Clonar este repositorio en `var/Owncloud/apps`
-1. Desde el usuario administrador de Owncloud habilitar la aplicaci처n.
+
+**1.** Clonar este repositorio en `var/Owncloud/apps`
+**1.** Desde el usuario administrador de Owncloud habilitar la aplicaci처n.
 
 En el campo **Folder name** escriba el nombre que quiere que se visualice en Owncloud.
 
@@ -23,6 +26,17 @@ En el campo **Available for** escriba s처lo el nombre del grupo de administraci�
 
 # Uso
 
-1. Seleccionar el archivo a renderizar.
-1. 
+**1.**  Escribir el nombre de la escena y seleccionar el archivo a renderizar.
+
+**2.** Definir el rango de frames a renderizar.
+
+**3.** Click en el bot처n **Renderizar**.
+
+![Archivo](https://lh6.googleusercontent.com/XmtXL3ij5IRjmpzHdY2d9Fxz7_yZU1luxaXmbJd9WWJ-U1987VVU4lrDZ_bk6u04FpxFfrkUuaWJmQE=w1316-h929)
+
+
+
+
+
+
 
