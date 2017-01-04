@@ -28,29 +28,3 @@ Requisitos:  Para las máquinas que van a funcionar como esclavos de renderizaci
 1. `Click derecho -> Afanasy -> Set to Server -> indicar la IP del servidor`
 1. Ejecutar **render.cmd** en el **Keeper** `Click derecho -> Afanasy -> Local Render`
 
-
-***
-
-_**Nota**_ 
-
-Para probar el funcionamiento independiente de AFANASY, seguir los pasos hasta aquí y crear una carpeta compartida entre el servidor y los esclavos de renderización para guardar las imágenes procesadas.
-
-# Configuración
-Esta configuración es necesaria para el trabajo con Owncloud.
-## Server
-### Variables de Entorno
-Hay algunas variables de entorno se establecieron en el servidor para hacer posible la comunicación entre la aplicación y Afanasy.
-
-Editar `sudo nano envvars` en `etc/apache2`. Al final del archivo agregar:
-* `export CGRU_LOCATION="/opt/cgru"`
-* `export CGRU_PYTHON="${CGRU_LOCATION}/lib/python"`
-* `export PYTHONPATH="${CGRU_PYTHON}"`
-
-### Archivos de Configuración
-1. Crear un archivo `config.json` en `opt/cgru` con la siguiente información
-`{"cgru_config":{
-  "af_servername:" "su ip",
-}}`
-1. Duplicar el archivo `setup.sh` , cambiar el nombre a `setup_render.sh` y editar la línea `export CGRU_LOCATION=$PWD` por `export CGRU_LOCATION ='/opt/cgru'`
-1. Crear el archivo `blenderjob.py` en `opt/cgru/afanasy/python` . Descargar [aquí](https://drive.google.com/open?id=0B-vSHA5joYhdQjN6NFBuaEJ1Wnc)
-
