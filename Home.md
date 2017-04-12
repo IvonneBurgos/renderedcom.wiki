@@ -19,7 +19,7 @@ Adicionalmente cuenta con un visor que permite ver los avances del proceso de re
 Se ha realizado pruebas utilizando:
 * Ubuntu 14.04, 64 bits
 
-## Lenguajes de Desarollo
+## Lenguajes de Desarrollo
 La aplicación está desarrollada con:
 * PHP 5.5.9
 * Javascript
